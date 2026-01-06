@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stroke Localization - Comprehensive MBBS Notes</title>
+    <style>
+      :root {
+        --primary-color: #2c3e50;
+        --accent-color: #3498db;
+        --highlight-bg: #fdf2ce;
+        --text-color: #333;
+        --bg-color: #f9f9f9;
+        --card-bg: #ffffff;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: var(--text-color);
+        background-color: var(--bg-color);
+        margin: 0;
+        padding: 20px;
+      }
+
+      .container {
+        max-width: 1000px;
+        margin: 0 auto;
+        background: var(--card-bg);
+        padding: 40px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+      }
+
+      h1 {
+        color: var(--primary-color);
+        border-bottom: 3px solid var(--accent-color);
+        padding-bottom: 10px;
+        text-align: center;
+      }
+
+      h2 {
+        color: var(--primary-color);
+        border-left: 5px solid var(--accent-color);
+        padding-left: 15px;
+        margin-top: 40px;
+        background-color: #f0f7fb;
+        padding: 10px 15px;
+      }
+
+      h3 {
+        color: #2980b9;
+        margin-top: 25px;
+      }
+
+      ul {
+        list-style-type: disc;
+        margin-left: 20px;
+      }
+
+      li {
+        margin-bottom: 8px;
+      }
+
+      strong {
+        color: #2c3e50;
+      }
+
+      /* Tables */
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 0.95em;
+      }
+
+      th,
+      td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+      }
+
+      th {
+        background-color: var(--primary-color);
+        color: white;
+      }
+
+      tr:nth-child(even) {
+        background-color: #f2f2f2;
+      }
+
+      /* ASCII Art / Code Blocks */
+      .ascii-art {
+        background-color: #2d2d2d;
+        color: #eee;
+        padding: 20px;
+        border-radius: 5px;
+        font-family: "Courier New", Courier, monospace;
+        white-space: pre;
+        overflow-x: auto;
+        margin: 20px 0;
+        font-weight: bold;
+      }
+
+      /* High Yield Box */
+      .high-yield {
+        background-color: #ffeaa7;
+        border: 2px solid #fdcb6e;
+        padding: 20px;
+        border-radius: 8px;
+        margin: 30px 0;
+      }
+      .high-yield h3 {
+        color: #d35400;
+        margin-top: 0;
+        text-transform: uppercase;
+        font-size: 1.1em;
+      }
+
+      /* Mnemonics Box */
+      .mnemonic-box {
+        background-color: #e8f6f3;
+        border: 2px solid #1abc9c;
+        padding: 15px;
+        border-radius: 8px;
+        margin: 20px 0;
+      }
+
+      /* Print Styles */
+      @media print {
+        body {
+          background: white;
+        }
+        .container {
+          box-shadow: none;
+          padding: 0;
+        }
+        .ascii-art {
+          border: 1px solid #000;
+          color: black;
+          background: white;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Stroke Localization Study Notes</h1>
+        <p style="text-align: center; font-style: italic">
+          Based on Dr. Archith Boloor's Lecture | Target: MBBS Final Year /
+          Post-Grad Entrance
+        </p>
+      </header>
+
+      <section>
+        <h2>SECTION A: TEXT NOTES</h2>
+
+        <h3>1. Definition and Nature of Illness</h3>
+        <p>
+          <strong>Definition:</strong> An acute onset of a focal neurological
+          deficit due to a vascular etiology.
+        </p>
+        <p>
+          <strong>WHO Criteria:</strong> A focal neurological deficit that
+          cannot be attributed to anything other than a vascular cause.
+        </p>
+
+        [Image of Ischemic vs Hemorrhagic stroke CT scan]
+
+        <ul>
+          <li>
+            <strong>Two Clinical Pillars:</strong>
+            <ol>
+              <li>
+                <strong>Nature of Illness:</strong> Pathology (Ischemia vs.
+                Hemorrhage).
+              </li>
+              <li><strong>Site of Lesion:</strong> Anatomy (Localization).</li>
+            </ol>
+          </li>
+        </ul>
+
+        <h4>Etiology & Classification</h4>
+        <ul>
+          <li>
+            <strong>Ischemic (80%):</strong> Thrombotic (most common overall)
+            vs. Embolic.
+          </li>
+          <li>
+            <strong>Hemorrhagic (20%):</strong> Intracerebral hemorrhage (ICH).
+          </li>
+          <li>
+            <strong>Epidemiology:</strong>
+            <ul>
+              <li><em>Elderly:</em> Thrombotic is 8x more common.</li>
+              <li><em>Young (<45y):</em> Embolic is 4x more common.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h3>2. Differentiating Stroke Types by History</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Thrombotic Stroke</th>
+              <th>Embolic Stroke</th>
+              <th>Hemorrhagic Stroke</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Timing</strong></td>
+              <td>Early Morning (4:00 AM)</td>
+              <td>During activity/awake</td>
+              <td>During activity/awake</td>
+            </tr>
+            <tr>
+              <td><strong>Onset</strong></td>
+              <td>Patient wakes up with deficit</td>
+              <td>Sudden onset while working</td>
+              <td>Sudden onset while working</td>
+            </tr>
+            <tr>
+              <td><strong>Progression</strong></td>
+              <td><strong>Step-ladder</strong> (Stroke in evolution)</td>
+              <td><strong>Maximum at onset</strong></td>
+              <td>Progressive (edema/mass effect)</td>
+            </tr>
+            <tr>
+              <td><strong>Pathophysiology</strong></td>
+              <td>High PAI-1 levels at 4 AM</td>
+              <td>Dislodged clot</td>
+              <td>Vessel rupture</td>
+            </tr>
+            <tr>
+              <td><strong>ICP Signs</strong></td>
+              <td>Absent initially</td>
+              <td>Absent</td>
+              <td>Present (Headache/Vomiting)</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>3. Risk Factor Analysis</h3>
+        <ul>
+          <li>
+            <strong>Thrombotic (Non-modifiable):</strong> Age, Male gender.
+          </li>
+          <li>
+            <strong>Thrombotic (Modifiable):</strong> HTN (95% cases), Diabetes,
+            Smoking.
+          </li>
+          <li>
+            <strong>Stroke in Young (Prothrombotic):</strong>
+            Hyperhomocysteinemia (Vegetarians), APLA, Protein C/S deficiency,
+            Vasculitis (TB, HIV).
+          </li>
+          <li>
+            <strong>Embolic:</strong> RHD, Atrial Fibrillation (Young) vs
+            Carotid Plaques (Elderly).
+          </li>
+          <li>
+            <strong>Hemorrhagic:</strong> Uncontrolled HTN (Basal Ganglia),
+            Amyloid Angiopathy (Lobar), AV Malformations (Young).
+          </li>
+        </ul>
+
+        <hr />
+
+        <h3>4. Terminology of Hemiplegia</h3>
+        <ul>
+          <li>
+            <strong>Dense Hemiplegia:</strong> UL = LL weakness (Internal
+            Capsule).
+          </li>
+          <li><strong>Brachial Hemiplegia:</strong> UL > LL (Cortex - MCA).</li>
+          <li><strong>Crural Hemiplegia:</strong> LL > UL (Cortex - ACA).</li>
+          <li>
+            <strong>Uncrossed:</strong> Lesion above decussation (Contralateral
+            weakness).
+          </li>
+          <li>
+            <strong>Crossed:</strong> Lesion at brainstem (Ipsilateral CN palsy
+            + Contralateral Hemiplegia).
+          </li>
+          <li>
+            <strong>Cruciate:</strong> Lesion at decussation (Medulla) -> Ipsi
+            UL + Contra LL.
+          </li>
+        </ul>
+
+        [Image of Motor Homunculus brain map]
+
+        <hr />
+
+        <h3>5. Localization - Anterior Circulation</h3>
+
+        <h4>A. Internal Capsule (Commonest Site)</h4>
+        <p>
+          Supplied by end-arteries. A lesion here packs a massive punch due to
+          fiber density.
+        </p>
+        [Image of Internal Capsule blood supply diagram]
+        <div class="mnemonic-box">
+          <strong>Clinical Tetrad of Internal Capsule Lesion:</strong>
+          <ol>
+            <li>Contralateral Dense Hemiplegia.</li>
+            <li>Contralateral UMN Facial Palsy (Lower face only).</li>
+            <li>Contralateral Hemisensory Loss.</li>
+            <li>Homonymous Hemianopia.</li>
+          </ol>
+          <em>*If ALL 4 are present, suspect Hemorrhage (Mass effect).</em>
+        </div>
+
+        <h4>B. Cortex</h4>
+        <ul>
+          <li>
+            <strong>ACA Territory:</strong> Medial surface. Leg area. ->
+            <em>Crural Hemiplegia.</em>
+          </li>
+          <li>
+            <strong>MCA Territory:</strong> Lateral surface. Face/Arm. ->
+            <em>Brachial Hemiplegia.</em>
+          </li>
+          <li>
+            <strong>Cortical Signs:</strong> Aphasia (Dominant), Apraxia,
+            Seizures, Hemi-neglect (Non-dominant).
+          </li>
+        </ul>
+
+        <hr />
+
+        <h3>6. Localization - Posterior Circulation (Brainstem)</h3>
+
+        [Image of Brainstem cross section cranial nerve nuclei]
+
+        <h4>A. Midbrain (Weber's Syndrome)</h4>
+        <ul>
+          <li><strong>Structures:</strong> CN 3, 4, Cerebral Peduncle.</li>
+          <li>
+            <strong>Signs:</strong>
+            <ul>
+              <li>Ipsilateral CN 3 Palsy (Down & Out, Ptosis, Mydriasis).</li>
+              <li>Contralateral Hemiplegia.</li>
+            </ul>
+          </li>
+        </ul>
+        [Image of Weber syndrome midbrain lesion]
+
+        <h4>B. Pons (Millard-Gubler Syndrome)</h4>
+        <ul>
+          <li><strong>Structures:</strong> CN 6, 7.</li>
+          <li>
+            <strong>Signs:</strong>
+            <ul>
+              <li>Ipsilateral LMN Facial Palsy (Whole face involved).</li>
+              <li>Ipsilateral CN 6 Palsy (Medial squint).</li>
+              <li>Contralateral Hemiplegia.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h4>C. Medulla</h4>
+        <div class="mnemonic-box">
+          <strong>Medial Medullary Syndrome (Dejerine's) - The 4 M's</strong>
+          <ul>
+            <li><strong>M</strong>otor Pathway (Contra Hemiplegia).</li>
+            <li><strong>M</strong>otor CN 12 (Ipsi tongue deviation).</li>
+            <li>
+              <strong>M</strong>edial Lemniscus (Contra Proprioception loss).
+            </li>
+            <li><strong>M</strong>LF (INO).</li>
+          </ul>
+        </div>
+
+        <div class="mnemonic-box">
+          <strong>Lateral Medullary Syndrome (Wallenberg's) - The 4 S's</strong
+          ><br />
+          <em>*Pyramidal Tract is SPARED (No Motor Weakness)*</em>
+          <ul>
+            <li><strong>S</strong>pinothalamic (Contra Pain/Temp Body).</li>
+            <li>
+              <strong>S</strong>pinal V (Ipsi Pain/Temp Face) ->
+              <em>Crossed Dissociated Sensory Loss.</em>
+            </li>
+            <li><strong>S</strong>ympathetic (Ipsilateral Horner's).</li>
+            <li><strong>S</strong>pinocerebellar (Ipsilateral Ataxia).</li>
+            <li>+ CN 9, 10, 11 (Hiccups, Dysphagia).</li>
+          </ul>
+        </div>
+        [Image of Wallenberg syndrome lateral medullary infarct]
+
+        <h4>D. Spinal Cord (Brown-Séquard)</h4>
+        <ul>
+          <li>
+            <strong>Ipsilateral:</strong> Hemiplegia + Proprioception loss.
+          </li>
+          <li><strong>Contralateral:</strong> Pain/Temp loss.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>SECTION B: VISUAL STUDY AIDS</h2>
+
+        <h3>1. Flowchart: Nature of Stroke</h3>
+        <div class="ascii-art">
+          PATIENT PRESENTATION | v WHEN DID THE DEFICIT START? |
+          +-----------------------------------------+ | | ON WAKING UP DURING
+          ACTIVITY (Early Morning / 4 AM) (Work, Exertion) | | v v THROMBOTIC
+          EMBOLIC OR HEMORRHAGIC (High PAI levels) | | +-------+-------+ | | |
+          PROGRESSION? MAX AT ONSET? ICP SIGNS? (Step-ladder) (Sudden Fall)
+          (Headache/Vomit) | | | v v v THROMBOTIC STROKE EMBOLIC HEMORRHAGIC
+        </div>
+
+        <h3>2. Concept Map: Rule of 4s</h3>
+        <div class="ascii-art">
+          +-------------------+-------------------+-------------------+ |
+          MIDBRAIN | PONS | MEDULLA |
+          +-------------------+-------------------+-------------------+ CN | 3,
+          4 | 5, 6, 7, 8 | 9, 10, 11, 12 |
+          +-------------------+-------------------+-------------------+ MEDIAL
+          (Motor/MLF) | CN 6 (Gaze) | CN 12 (Tongue) | | CN 3 (Eye) | +
+          Pyramidal | + Pyramidal | | Weber's Syn | | Dejerine's Syn |
+          +-------------------+-------------------+-------------------+ LATERAL
+          (Sensory) | CN 7 (Face) | CN 9, 10, 11 | | Red Nucleus | CN 5 (Jaw) |
+          (Hiccups/Gag) | | Benedikt's | Millard-Gubler | Wallenberg Syn |
+          +-------------------+-------------------+-------------------+
+        </div>
+      </section>
+
+      <section class="high-yield">
+        <h3>Instructor Emphasized Questions & High Yield Alerts</h3>
+        <ul>
+          <li>
+            <strong>Why 4 AM Thrombosis?</strong> High PAI-1 levels suppress
+            fibrinolysis in the early morning.
+          </li>
+          <li>
+            <strong>No Babinski?</strong> Lateral Medullary Syndrome
+            (Wallenberg's) - Pyramidal tract is spared.
+          </li>
+          <li>
+            <strong>Persistent Hiccups?</strong> Specific sign of Lateral
+            Medullary Syndrome.
+          </li>
+          <li>
+            <strong>Paraplegia in Stroke?</strong> Unpaired Anterior Cerebral
+            Artery (ACA) occlusion.
+          </li>
+          <li>
+            <strong>BP Management:</strong> DO NOT lower BP in ischemic stroke
+            (unless >220/120) to preserve the Penumbra.
+          </li>
+          <li>
+            <strong>New TIA Definition:</strong> Deficit &lt; 1 hour AND Normal
+            MRI.
+          </li>
+          <li>
+            <strong>Exaggerated Jaw Jerk:</strong> Pseudo-bulbar palsy
+            (Bilateral UMN lesion above Pons).
+          </li>
+        </ul>
+      </section>
+
+      <footer
+        style="
+          text-align: center;
+          margin-top: 50px;
+          color: #7f8c8d;
+          font-size: 0.9em;
+        "
+      >
+        <p>
+          Generated for General Medicine (Neurology) Review | Dr. Archith Boloor
+          Lecture Series
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
